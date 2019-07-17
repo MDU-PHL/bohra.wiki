@@ -1,4 +1,56 @@
 Bohra can be run in two modes `run` for an initial analysis and `rerun` for a re-analysis.
 
 ### Run
-```
+```bohra run -h
+usage: bohra run [-h] [--input_file INPUT_FILE] [--job_id JOB_ID]
+                 [--reference REFERENCE] [--mask MASK]
+                 [--pipeline {sa,s,a,all}]
+                 [--assembler {shovill,skesa,spades}] [--cpus CPUS]
+                 [--minaln MINALN] [--prefillpath PREFILLPATH] [--mdu MDU]
+                 [--workdir WORKDIR] [--resources RESOURCES] [--force]
+                 [--dryrun] [--gubbins]
+
+optional arguments:
+  -h, --help            show this help message and exit
+  --input_file INPUT_FILE, -i INPUT_FILE
+                        Input file = tab-delimited with 3 columns
+                        <isolatename> <path_to_read1> <path_to_read2>
+                        (default: )
+  --job_id JOB_ID, -j JOB_ID
+                        Job ID, will be the name of the output directory
+                        (default: )
+  --reference REFERENCE, -r REFERENCE
+                        Path to reference (.gbk or .fa) (default: )
+  --mask MASK, -m MASK  Path to mask file if used (.bed) (default: False)
+  --pipeline {sa,s,a,all}, -p {sa,s,a,all}
+                        The pipeline to run. SNPS ('s') will call SNPs and
+                        generate phylogeny, ASSEMBLIES ('a') will generate
+                        assemblies and perform mlst and species identification
+                        using kraken2, SNPs and ASSEMBLIES ('sa' - default)
+                        will perform SNPs and ASSEMBLIES. ALL ('all') will
+                        perform SNPS, ASSEMBLIES and ROARY for pan-genome
+                        analysis (default: sa)
+  --assembler {shovill,skesa,spades}, -a {shovill,skesa,spades}
+                        Assembler to use. (default: shovill)
+  --cpus CPUS, -c CPUS  Number of CPU cores to run, will define how many rules
+                        are run at a time (default: 36)
+  --minaln MINALN, -ma MINALN
+                        Minimum percent alignment (default: 0)
+  --prefillpath PREFILLPATH, -pf PREFILLPATH
+                        Path to existing assemblies - in the form
+                        path_to_somewhere/isolatename/contigs.fa (default:
+                        None)
+  --mdu MDU             If running on MDU data (default: True)
+  --workdir WORKDIR, -w WORKDIR
+                        Working directory, default is current directory
+                        (default: /home/khhor)
+  --resources RESOURCES, -s RESOURCES
+                        Directory where templates are stored (default:
+                        /home/khhor/dev/bohra/bohra/templates)
+  --force, -f           Add if you would like to force a complete restart of
+                        the pipeline. All previous logs will be lost.
+                        (default: False)
+  --dryrun, -n          If you would like to see a dry run of commands to be
+                        executed. (default: False)
+  --gubbins, -g         If you would like to run gubbins. NOT IN USE YET -
+                        PLEASE DO NOT USE (default: False)```
