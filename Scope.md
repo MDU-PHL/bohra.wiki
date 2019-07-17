@@ -8,7 +8,7 @@ This pipeline requires a tab-delimited file containing the paths to the reads wh
 ## Related MDU documents
 SOP/Form number	| Title 
 -----------|-----------------------------------------
-**MMS147** | Validation of SNP detection and interpretation of genomic relatedness
+**V0154_MMS147** | Validation of SNP detection and interpretation of genomic relatedness
 **MMS103** | Whole genome sequencing
 **V0113_MMS103** | Validation of MMS103 (Whole Genome Sequencing)
 **BIS001** | Read data quality control
