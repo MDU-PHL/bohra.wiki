@@ -18,3 +18,4 @@
 [devreq]:https://github.com/MDU-PHL/bohra/wiki/Development
 [vercont]:https://github.com/MDU-PHL/bohra/wiki/Version-control
 [scope]:https://github.com/MDU-PHL/bohra/wiki/Scope
+[running]:https://github.com/MDU-PHL/bohra/wiki/Running
