@@ -12,6 +12,10 @@ Primarily the characteristics of the dataset should inform the choice of approac
 
 ## Choosing a method for determination of genomic relatedness
 
+Below is a discussion of commonly used approaches to determining genomic relatedness and factors that may effect the interpretation of genomic relatendess. Other algorithms and approaches may be used if the dataset meets the statistical or algorithmic assumptions of the approach.
+
 _Single-linkage clustering_
 
-Calculating pairwise SNP distances followed by single-linkage clustering and application of thresholds can be implemented for many species routinely analysed at MDU. As demonstrated in section 8.2.2 of V0154 and in published studies it is useful for point source outbreaks. In addition, it can also be used in genomic surveillance for some species (such as M tuberculosis). 
+Calculating pairwise SNP distances followed by single-linkage clustering and application of thresholds can be implemented for many species routinely analysed at MDU. As demonstrated in section 8.2.2 of V0154 and in published studies it is useful for point source outbreaks. In addition, it can also be used in genomic surveillance for some species (such as M tuberculosis).
+Determination of appropriate thresholds for clustering is species and dataset specific. They should be chosen based on domain knowledge and examination of relevant literature sources. Homogeneity in the pairwise distances should also be considered, for example a population of species from a particular environmental niche may exhibit a very homogenous population and therefore the application of thresholds determined from a more diverse population would not be appropriate. Furthermore the temporal relationships between isolates may impact in the validity and application of single-linkage clustering and SNP distance thresholds and should be considered when interpreting genomic relatedness.
+
