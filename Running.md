@@ -1,6 +1,10 @@
 Bohra can be run in two modes `run` for an initial analysis and `rerun` for a re-analysis.
 
 ### Run
+
+**Minimal command**
+`bohra run -r path/to/reference -i path/to/inputfile -j unique_id -m path/to/maskfile (optional)`
+
 ```bohra run -h
 usage: bohra run [-h] [--input_file INPUT_FILE] [--job_id JOB_ID]
                  [--reference REFERENCE] [--mask MASK]
@@ -63,6 +67,12 @@ The following behaviour on a rerun should be expected;
 * New reference will result in calling of snps in all isolates of the analysis
 * If the reference is unchanged SNPs will only be called on new isolates
 * Determination of core alignment, distances and generation of trees will occur for every rerun
+
+`-r` and `-m` are only required if these are to be different to the previous run. If not Bohra will detect and use the previous reference and mask files. Also changes to the isolates included should be made to the input file used in the original run. New isolates can be added to the bottom of the input file and prefixing an isolate with `#` will remove it from the analysis.
+
+**Minimal command**
+`bohra rerun`
+
 ```usage: bohra rerun [-h] [--reference REFERENCE] [--mask MASK] [--cpus CPUS]
                    [--workdir WORKDIR] [--resources RESOURCES] [--dryrun]
                    [--gubbins] [--keep]
