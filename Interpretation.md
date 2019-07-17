@@ -8,14 +8,18 @@ The quality of the dataset is important when determining and interpreting genomi
 Other considerations that may impact an analysis include poor or outlying assemblies that may indicate that an isolate is not be suitable for analysis. In addition, the percentage of the genome which aligned to the reference (low percentage alignment would indicate that the reference could be reconsidered), distribution of the SNPs across the genome (a high concentration may indicate mobile elements). Observations that indicate poor assembly, alignment or the presence of mobile elements do not preclude the inclusion of an isolate in an analysis, but may be incorporated into the interpretation. 
 
 
-Primarily the characteristics of the dataset should inform the choice of approach to determine genomic relationships. Characteristics that should be noted are phylogenetic characterstics, the distribution of pairwise distances (homogeneity of the dataset) as well as the year of sampling (where this information is not provided the prefix of the MDU ID may be a useful indicator)
+It should be noted that a set method will not always be appropriate, even within the same species, and the choice should be determined by the dataset and context of the data. Characteristics that should be noted are phylogenetic characterstics, the distribution of pairwise distances (homogeneity of the dataset) as well as the year of sampling (where this information is not provided the prefix of the MDU ID may be a useful indicator). 
 
 ## Choosing a method for determination of genomic relatedness
 
-Below is a discussion of commonly used approaches to determining genomic relatedness and factors that may effect the interpretation of genomic relatendess. Other algorithms and approaches may be used if the dataset meets the statistical or algorithmic assumptions of the approach.
+Below is a discussion of commonly used approaches for determining genomic relatedness and factors that may effect the interpretation of the results. Other algorithms and approaches may be used if the dataset meets the statistical or algorithmic assumptions of the approach.
 
 _Single-linkage clustering_
 
-Calculating pairwise SNP distances followed by single-linkage clustering and application of thresholds can be implemented for many species routinely analysed at MDU. As demonstrated in section 8.2.2 of V0154 and in published studies it is useful for point source outbreaks. In addition, it can also be used in genomic surveillance for some species (such as M tuberculosis).
+Calculating pairwise SNP distances followed by single-linkage clustering and application of thresholds can be implemented for many species routinely analysed at MDU. As demonstrated in section 8.2.2 of V0154 and in published studies it is useful for point source outbreaks. In addition, it can also be used in genomic surveillance for some species (such as _M tuberculosis_).
 Determination of appropriate thresholds for clustering is species and dataset specific. They should be chosen based on domain knowledge and examination of relevant literature sources. Homogeneity in the pairwise distances should also be considered, for example a population of species from a particular environmental niche may exhibit a very homogenous population and therefore the application of thresholds determined from a more diverse population would not be appropriate. Furthermore the temporal relationships between isolates may impact in the validity and application of single-linkage clustering and SNP distance thresholds and should be considered when interpreting genomic relatedness.
+
+_heirBAPS_
+
+Single-linkage clustering treats all SNP distances as equal and does not incorporate the positional information of SNPs. For rapidly evolving species or datasets that are temporally restricted this positional information may not be relevant. However, for some datasets this sort of resolution will be important to interpret genomic relatedness.
 
