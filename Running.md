@@ -1,4 +1,5 @@
-Bohra can be run in two modes `run` for an initial analysis and `rerun` for a re-analysis.
+Bohra can be run in two modes `run` for an initial analysis and `rerun` for a re-analysis. A `.html` report is generated allowing for the visualisation of tree and examination of the dataset to provide insights that may be useful in interpretation of the results.
+
 ### Set up
 
 **Isolate selection**
@@ -128,3 +129,4 @@ optional arguments:
   --gubbins, -g         If you would like to run gubbins. NOT IN USE YET -
                         PLEASE DO NOT USE (default: False)
   --keep, -k            Keep report from previous run (default: False)```
+
