@@ -54,3 +54,31 @@ optional arguments:
                         executed. (default: False)
   --gubbins, -g         If you would like to run gubbins. NOT IN USE YET -
                         PLEASE DO NOT USE (default: False)```
+### Rerun
+A rerun may be performed if changes to the reference and/or mask file are needed. In addition, if isolates need to be removed or added to the analysis. 
+The following behaviour on a rerun should be expected;
+* New reference will result in calling of snps in all isolates of the analysis
+* If the reference is unchanged SNPs will only be called on new isolates
+* Determination of core alignment, distances and generation of trees will occur for every rerun
+```usage: bohra rerun [-h] [--reference REFERENCE] [--mask MASK] [--cpus CPUS]
+                   [--workdir WORKDIR] [--resources RESOURCES] [--dryrun]
+                   [--gubbins] [--keep]
+
+optional arguments:
+  -h, --help            show this help message and exit
+  --reference REFERENCE, -r REFERENCE
+                        Path to reference (.gbk or .fa) (default: )
+  --mask MASK, -m MASK  Path to mask file if used (.bed) (default: )
+  --cpus CPUS, -c CPUS  Number of CPU cores to run, will define how many rules
+                        are run at a time (default: 36)
+  --workdir WORKDIR, -w WORKDIR
+                        Working directory, default is current directory
+                        (default: /home/khhor)
+  --resources RESOURCES, -s RESOURCES
+                        Directory where templates are stored (default:
+                        /home/khhor/dev/bohra/bohra/templates)
+  --dryrun, -n          If you would like to see a dry run of commands to be
+                        executed. (default: False)
+  --gubbins, -g         If you would like to run gubbins. NOT IN USE YET -
+                        PLEASE DO NOT USE (default: False)
+  --keep, -k            Keep report from previous run (default: False)```
