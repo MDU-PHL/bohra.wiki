@@ -1,4 +1,12 @@
 Bohra can be run in two modes `run` for an initial analysis and `rerun` for a re-analysis.
+### Set up
+
+**Input file**
+The input file needs to be a tab-delimited file with three columns IsolateID, path to R1 and path to R2
+```
+Isolate-ID    /path/to/reads/R1.fq.gz    /path/to/reads/R2.fq.gz
+```
+
 
 ### Run
 
