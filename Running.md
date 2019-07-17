@@ -1,11 +1,29 @@
 Bohra can be run in two modes `run` for an initial analysis and `rerun` for a re-analysis.
 ### Set up
 
+**Isolate selection**
+
+_Establishment of relationships for outbreaks_
+
+Isolate selection is determined by the requesting staff member and should include both isolates from the investigation (where an outbreak or specific set of isolates is involved) as well as relevant context isolates. If no context isolates are supplied, selection of context isolates can be based the same ST or typing group, year and or location. If no MDU isolates are available publicly available sequences (that have been downloaded and passed MDU QC MMS103) can also be included.
+
+_Surveillance_
+
+For surveillance an appropriate dataset should be established by the requesting staff member and MDU bioinformatics. New isolates will be added to the analysis according to an appropriate time interval and the analysis rerun (see below).
+
 **Input file**
-The input file needs to be a tab-delimited file with three columns IsolateID, path to R1 and path to R2
+
+The input file needs to be a tab-delimited file with three columns IsolateID, path to R1 and path to R2. 
 ```
 Isolate-ID    /path/to/reads/R1.fq.gz    /path/to/reads/R2.fq.gz
 ```
+
+**Reference**
+
+The choice of reference is important for the accuracy of SNP detection and therefore the investigation of genomic relatedness. Appropriate references should be chosen following the guidelines below.
+1. A closed reference from the same ST (where applicable) or a gold-standard reference (as may be used in M. tuberculosis).
+2. A pacbio or nanopore assembly from MDU that is of the same type as the query dataset
+3. A
 
 
 ### Run
