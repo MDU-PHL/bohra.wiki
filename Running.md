@@ -3,6 +3,7 @@ Bohra can be run in two modes `run` for an initial analysis and `rerun` for a re
 ### Run
 
 **Minimal command**
+
 `bohra run -r path/to/reference -i path/to/inputfile -j unique_id -m path/to/maskfile (optional)`
 
 ```bohra run -h
@@ -71,6 +72,7 @@ The following behaviour on a rerun should be expected;
 `-r` and `-m` are only required if these are to be different to the previous run. If not Bohra will detect and use the previous reference and mask files. Also changes to the isolates included should be made to the input file used in the original run. New isolates can be added to the bottom of the input file and prefixing an isolate with `#` will remove it from the analysis.
 
 **Minimal command**
+
 `bohra rerun`
 
 ```usage: bohra rerun [-h] [--reference REFERENCE] [--mask MASK] [--cpus CPUS]
