@@ -23,7 +23,12 @@ Isolate-ID    /path/to/reads/R1.fq.gz    /path/to/reads/R2.fq.gz
 The choice of reference is important for the accuracy of SNP detection and therefore the investigation of genomic relatedness. Appropriate references should be chosen following the guidelines below.
 1. A closed reference from the same ST (where applicable) or a gold-standard reference (as may be used in M. tuberculosis).
 2. A pacbio or nanopore assembly from MDU that is of the same type as the query dataset
-3. A
+3. A high quality de novo assembly of either an isolate in the dataset or an isolate of the same ST or type.
+
+**Mask**
+
+Phage masking is important for to prevent the inflation of SNPs that can be introduced by horizontal transfer as opposed to vertical transfer. For closed genomes or those that are publicly available `phaster-query.pl` can be used to identify regions for masking. If a denovo assembly is used the website `phaster.ca` can be used. Regions for masking should be provided in `.bed` format.
+
 
 
 ### Run
