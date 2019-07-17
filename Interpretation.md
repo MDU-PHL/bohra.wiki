@@ -1,0 +1,6 @@
+## Introduction
+Determination and interpretation of genomic relatedness aims to find groups within a dataset and calculate the distances between individual isolates within those smaller groups. It can be performed using many methods, including but not limited to single-linkage analysis of pairwise SNP distances, ClusterPicker and heirBAPS.  The choice of method used to determine genomic relatedness should be dependent upon the species involved, the context of the analysis and may involve incorporation of additional information and domain knowledge.
+
+## Condsiderations
+
+ Many of these tools can be computationally intensive, particularly for larger datasets. The standard approach implemented here, calculating pairwise SNP distances followed by investigating the distribution of these distances within a dataset prior to clustering and application of thresholds (Figure 7) is not restricted to a specific species or use case and can be implemented for species routinely analysed at MDU, as demonstrated in section 8.2.2 and in published studies [REF].
