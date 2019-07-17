@@ -53,8 +53,11 @@ optional arguments:
   --dryrun, -n          If you would like to see a dry run of commands to be
                         executed. (default: False)
   --gubbins, -g         If you would like to run gubbins. NOT IN USE YET -
-                        PLEASE DO NOT USE (default: False)```
+                        PLEASE DO NOT USE (default: False)
+```
+
 ### Rerun
+
 A rerun may be performed if changes to the reference and/or mask file are needed. In addition, if isolates need to be removed or added to the analysis. 
 The following behaviour on a rerun should be expected;
 * New reference will result in calling of snps in all isolates of the analysis
