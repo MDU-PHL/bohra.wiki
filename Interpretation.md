@@ -21,5 +21,5 @@ Determination of appropriate thresholds for clustering is species and dataset sp
 
 _heirBAPS_
 
-Single-linkage clustering treats all SNP distances as equal and does not incorporate the positional information of SNPs. For rapidly evolving species or datasets that are temporally restricted this positional information may not be relevant. However, for some datasets this sort of resolution will be important to interpret genomic relatedness.
+Single-linkage clustering treats all SNP distances as equal and does not incorporate the positional information of SNPs. For rapidly evolving species or datasets that are temporally restricted this positional information may not be relevant. However, for some datasets this sort of resolution will be important to interpret genomic relatedness. heirBAPS is an algorithm which assigns sequences to groups based on allele frequency, that is the frequency of a given sequence/SNP
 
