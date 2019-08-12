@@ -25,5 +25,8 @@ Single-linkage clustering treats all SNP distances as equal and does not incorpo
 
 _Bootstrap support
 
-In some instances, the above algorithms may not be necessary or suitable, such as in instances where there is a clear clade of interest that is quite distinct from the rest of the phylogeny. In these instances an alternative approach, which may in fact be applied to many settings, is to identify clades of interest in a maximum-liklihood phylogeny based on high bootstrap support and perform clustering only on the isolates in those clades of interest. This approach has the advantage of being computationally less intensive and providing good resolution specific to isolates of interest.
+In some instances, the above algorithms may not be necessary or suitable, such as in instances where there is a clear clade of interest that is quite distinct from the rest of the phylogeny. In these instances an alternative approach, which may in fact be applied to many settings, is to identify clades of interest in a maximum-liklihood phylogeny based on high bootstrap support and observe or perform clustering only on the isolates in those clades of interest. This approach has the advantage of being computationally less intensive and providing good resolution specific to isolates of interest.
 
+## Interpreting the degree of genomic-relatedness
+
+Interpreting the degree of genomic relatedness will be dependent upon the species involved, the specific question that is being addressed (outbreak investigations, surveillance etc) and also the method that 
