@@ -25,3 +25,4 @@
 [deploy]:https://github.com/MDU-PHL/bohra/wiki/Deployment
 [valreport]:https://github.com/MDU-PHL/bohra/wiki/Validation-Report
 [protocol]:https://github.com/MDU-PHL/bohra/wiki/Protocol
+[knownissues]:https://github.com/MDU-PHL/bohra/wiki/Known-Issues
