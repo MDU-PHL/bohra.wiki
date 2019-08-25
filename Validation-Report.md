@@ -16,3 +16,16 @@ Coverage | Accuracy (%)	| Sensitivity (%) | Specificity (%) | Positive predictiv
 100 | 99.3 | 97.8 | 99.9 | 99.8 | 99.0 | 2.01 | 0 +/- 1 | PASS
 150 | 99.6 | 98.9 | 100.0 | 99.9 | 99.5 | 2.86 | 0 +/- 1 | PASS
 200 | 99.4 | 98.2 | 99.9 | 99.8 | 99.2 | 4.26 | 0 +/- 1 | PASS
+
+### Interpretation of genomic relatedness
+Outbreak | Accuracy (%) | Recovery of known relationships (%) | PASS/FAIL
+Outbreak 1 (C. jejuni) | 100.0 | 100.0 | PASS
+Outbreak 2 (E. coli) | 100.0 | 100.0 | PASS
+Outbreak 3 (L. monocytogenes) | 96.8 | 95.0 | PASS
+Outbreak 4 (M. tuberculosis) | 94.7 | 100.0 | PASS
+Outbreak 5 (S. enterica ser Barielly) | 100.0 | 100.0 | PASS
+Outbreak 6 (S. aureus) | 100.0 | 100.0 | PASS
+Outbreak 7 (S. enterica ser Infantis) | 98.0 | 100.0 | PASS
+Outbreak 8 (S. enterica ser Enteriditis) | 100.0 | 100.0 | PASS
+Outbreak 9 (S. enterica ser Typhimurium) | 88.9 | 100.0 | FAIL
+
