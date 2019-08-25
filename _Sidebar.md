@@ -21,3 +21,4 @@
 [running]:https://github.com/MDU-PHL/bohra/wiki/Running
 [reporting]:https://github.com/MDU-PHL/bohra/wiki/Reporting
 [risks]:https://github.com/MDU-PHL/bohra/wiki/Risks
+[interp]:https://github.com/MDU-PHL/bohra/wiki/Interpretation
