@@ -43,6 +43,7 @@ Relationships should be reported as degrees of relatedness, such as 'possibly', 
 
 These methods are recommended for species for which interpretation of genomic relatedness is common at MDU. However, please note that if there is a valid reason for implementing an alternative method or threshold this should be discussed with a senior Bioinformatician.
 
-Species | Recommended method | Alternative method |
---------|--------------------|--------------------|
-**S. enterica** | Single-linkage clustering of pairwise distances (thresholds 5,10,20) | NA |
+Species      | Recommended method | Alternative method |
+-------------|--------------------|--------------------|
+*S. enterica* | Single-linkage clustering of pairwise distances (thresholds 5,10,20) | NA |
+--------------|-------------------|--------------------|
