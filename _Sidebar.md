@@ -7,7 +7,7 @@
 * [Scope][scope]
 * [Running][running]
 * [Interpretation][interp]
-* [Reporting][report]
+* [Reporting][reporting]
 * [Risks][risks]
 * [Known issues][knownissues]
 
@@ -19,3 +19,5 @@
 [vercont]:https://github.com/MDU-PHL/bohra/wiki/Version-control
 [scope]:https://github.com/MDU-PHL/bohra/wiki/Scope
 [running]:https://github.com/MDU-PHL/bohra/wiki/Running
+[reporting]:https://github.com/MDU-PHL/bohra/wiki/Reporting
+[risks]:https://github.com/MDU-PHL/bohra/wiki/Risks
