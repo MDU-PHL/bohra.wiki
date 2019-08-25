@@ -18,6 +18,7 @@ Coverage | Accuracy (%)	| Sensitivity (%) | Specificity (%) | Positive predictiv
 200 | 99.4 | 98.2 | 99.9 | 99.8 | 99.2 | 4.26 | 0 +/- 1 | PASS
 
 ### Interpretation of genomic relatedness
+
 Outbreak | Accuracy (%) | Recovery of known relationships (%) | PASS/FAIL
 Outbreak 1 (C. jejuni) | 100.0 | 100.0 | PASS
 Outbreak 2 (E. coli) | 100.0 | 100.0 | PASS
