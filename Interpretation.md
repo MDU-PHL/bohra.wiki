@@ -23,10 +23,18 @@ _heirBAPS_
 
 Single-linkage clustering treats all SNP distances as equal and does not incorporate the positional information of SNPs. For rapidly evolving species or datasets that are temporally restricted this positional information may not be relevant. However, for some datasets this sort of resolution will be important to interpret genomic relatedness. heirBAPS is an algorithm which assigns sequences to groups based on allele frequency. Sequences are partitioned based allele frequency, and these partitions further clustered again based on allele frequencies. This process can be repeated until the desired level of resolution is reached.
 
-_Bootstrap support
+_Bootstrap support_
 
-In some instances, the above algorithms may not be necessary or suitable, such as in instances where there is a clear clade of interest that is quite distinct from the rest of the phylogeny. In these instances an alternative approach, which may in fact be applied to many settings, is to identify clades of interest in a maximum-liklihood phylogeny based on high bootstrap support and observe or perform clustering only on the isolates in those clades of interest. This approach has the advantage of being computationally less intensive and providing good resolution specific to isolates of interest.
+In some instances, the above algorithms may not be necessary or suitable, such as in instances where there is a clear clade of interest that is quite distinct from the rest of the phylogeny. In these instances an alternative approach, which may in fact be applied to many settings, is to identify clades of interest in a maximum-liklihood phylogeny based on high bootstrap support and perform clustering only on the isolates in those clades of interest. This approach has the advantage of being computationally less intensive and providing good resolution specific to isolates of interest.
 
 ## Interpreting the degree of genomic-relatedness
 
-Interpreting the degree of genomic relatedness will be dependent upon the species involved, the specific question that is being addressed (outbreak investigations, surveillance etc) and also the method that 
+_Acceptance/Rejection_
+
+Only data that has passed MMS103 (Whole Genome Sequencing) is to be used in this test. As such all data will have met the LOD for hqSNP detection laid out in V0154 (>= 30X coverage). For this reason there are no circumstances under which this test should be rejected.
+
+_Interpretation_
+
+Interpreting the degree of genomic relatedness will be dependent upon the species involved, the specific question that is being addressed (outbreak investigations, surveillance etc) and also the method that is employed. Outbreak investigations will generally be interpreted in relation to an index or query isolate(s). Surveillance investigations should be interpreted in relation to any isolate for which a relationship has been identified, possibly within a given timeframe. The timeframe will likely be specified by the requesting organisation on the basis of disease characteristics such as incubation time, duration of illness and mode of transmission. 
+
+Relationships should be reported as degrees of relatedness, such as 'possibly', 'highly' or 'unlikely' with the method and criteria used to establish these degrees reported. 
