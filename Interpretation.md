@@ -41,7 +41,7 @@ Relationships should be reported as degrees of relatedness, such as 'possibly', 
 
 ## Recommended methods for common species
 
-These methods are recommended for species for which interpretation of genomic relatedness is common at MDU. However, please note that if there is a valid reason for implementing an alternative method or threshold this should be discussed with a senior Bioinformatician.
+These methods are recommended for species for which interpretation of genomic relatedness is common at MDU. However these methods are not directly transferable to all cases, if there is a valid reason for implementing an alternative method or threshold this should be discussed with a senior Bioinformatician. Furthermore, 
 
 Species      | Recommended method | Alternative method |
 -------------|--------------------|--------------------|
