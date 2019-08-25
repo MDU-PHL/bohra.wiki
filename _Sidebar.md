@@ -24,4 +24,4 @@
 [interp]:https://github.com/MDU-PHL/bohra/wiki/Interpretation
 [deploy]:https://github.com/MDU-PHL/bohra/wiki/Deployment
 [valreport]:https://github.com/MDU-PHL/bohra/wiki/Validation-Report
-[protocol]:https://github.com/MDU-PHL/bohra/wiki/Protocl
+[protocol]:https://github.com/MDU-PHL/bohra/wiki/Protocol
