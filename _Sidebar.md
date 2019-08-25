@@ -22,3 +22,4 @@
 [reporting]:https://github.com/MDU-PHL/bohra/wiki/Reporting
 [risks]:https://github.com/MDU-PHL/bohra/wiki/Risks
 [interp]:https://github.com/MDU-PHL/bohra/wiki/Interpretation
+[deploy]:https://github.com/MDU-PHL/bohra/wiki/Deployment
