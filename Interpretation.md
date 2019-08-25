@@ -38,3 +38,11 @@ _Interpretation_
 Interpreting the degree of genomic relatedness will be dependent upon the species involved, the specific question that is being addressed (outbreak investigations, surveillance etc) and also the method that is employed. Outbreak investigations will generally be interpreted in relation to an index or query isolate(s). Surveillance investigations should be interpreted in relation to any isolate for which a relationship has been identified, possibly within a given timeframe. The timeframe will likely be specified by the requesting organisation on the basis of disease characteristics such as incubation time, duration of illness and mode of transmission. 
 
 Relationships should be reported as degrees of relatedness, such as 'possibly', 'highly' or 'unlikely' with the method and criteria used to establish these degrees reported. 
+
+## Recommended methods for common species
+
+These methods are recommended for species for which interpretation of genomic relatedness is common at MDU. However, please note that if there is a valid reason for implementing an alternative method or threshold this should be discussed with a senior Bioinformatician.
+
+Species | Recommended method | Alternative method |
+--------|--------------------|--------------------|
+**S. enterica** | Single-linkage clustering of pairwise distances (thresholds 5,10,20) | NA |
