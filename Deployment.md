@@ -1,0 +1,1 @@
+Running `invoke deploy` will push `bohra` to **PyPi** and to **github**, enabling installation with `pip3 bohra`.
