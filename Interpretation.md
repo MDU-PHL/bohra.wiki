@@ -48,3 +48,4 @@ Species      | Recommended method | Alternative method |
 *S. enterica* | Single-linkage clustering of pairwise distances (thresholds 5,10,20) | NA |
 *L. monocytogenes* | Single-linkage clustering of pairwise distances (thresholds 5,10) | heirBAPS |
 *M. tuberculosis* | Single-linkage clustering of pairwise distances (thresholds 5,12) | NA |
+Carbapenamase producing enterobacteria (CPE) | Bootstrap support | NA | 
