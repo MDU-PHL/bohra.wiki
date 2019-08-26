@@ -35,7 +35,7 @@ Only data that has passed MMS103 (Whole Genome Sequencing) is to be used in this
 
 _Interpretation_
 
-Interpreting the degree of genomic relatedness will be dependent upon the species involved, the specific question that is being addressed (outbreak investigations, surveillance etc) and also the method that is employed. Outbreak investigations will generally be interpreted in relation to an index or query isolate(s). Surveillance investigations should be interpreted in relation to any isolate for which a relationship has been identified, possibly within a given timeframe. The timeframe will likely be specified by the requesting organisation on the basis of disease characteristics such as incubation time, duration of illness and mode of transmission. 
+Interpreting the degree of genomic relatedness will be dependent upon the species involved, the specific question that is being addressed (outbreak investigations, surveillance etc) and also the method that is employed. Outbreak investigations will generally be interpreted in relation to an index or set of query isolate(s). Surveillance investigations should be interpreted in relation to any isolate for which a relationship has been identified, possibly within a given timeframe. The timeframe will likely be specified by the requesting organisation on the basis of disease characteristics such as incubation time, duration of illness and mode of transmission. 
 
 Relationships should be reported as degrees of relatedness, such as 'possibly', 'highly' or 'unlikely' with the method and criteria used to establish these degrees reported. 
 
