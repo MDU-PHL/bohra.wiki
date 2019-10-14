@@ -5,7 +5,7 @@ Determination and interpretation of genomic relatedness aims to find groups with
 
 _Acceptance/Rejection_
 
-Only data that has passed MMS103 (Whole Genome Sequencing) is to be used in this test. As such all data will have met the LOD for hqSNP detection laid out in V0154 (>= 30X coverage). For this reason there are no circumstances under which this test should be rejected.
+Only data that has passed MMS103 (Whole Genome Sequencing) is to be used in this test. As such all data will have met the LOD for hqSNP detection laid out in V0154 (>= 40X coverage). For this reason there are no circumstances under which this test should be rejected. However, as discussed below, the interpretation of genomic relatedness is iterative and must involve participation of the requestor or epidemiologist of record.
 
 _Interpretation_
 
@@ -16,17 +16,11 @@ If the analysis is part of an ongoing job request, for example surveillance or M
 ![](https://bioinformatics.mdu.unimelb.edu.au/~khhor/images/cluster_interpretation.png)
 *Figure 1: Decision tree for process of interpretation of genomic relatedness*
 
-
-
-
 ## Examination of the dataset
 
-The quality of the dataset is important when determining and interpreting genomic relatedness. The bohra pipeline provides some supplementary anaylsis which may be used to establish the validity of the dataset. In particular, the quality and depth of coverage of the sequencing should be > 30 and > 40 respectively (based on MMS103 and MMS147 validation), isolates that do not adhere to these thresholds should be removed from the analysis and the bohra rerun (see Running). 
+The quality of the dataset is important when determining and interpreting genomic relatedness. The bohra pipeline provides some supplementary analysis which may be used to assess the validity of the dataset. In particular, the quality and depth of coverage of the sequencing should be > 30 and > 40 respectively (based on MMS103 and MMS147 validation), isolates that do not adhere to these thresholds should be removed from the analysis and the bohra rerun (see Running). 
 
-Other considerations that may impact an analysis include poor or outlying assemblies that may indicate that an isolate is not be suitable for analysis. In addition, the percentage of the genome which aligned to the reference (low percentage alignment would indicate that the reference could be reconsidered), distribution of the SNPs across the genome (a high concentration may indicate mobile elements). Observations that indicate poor assembly, alignment or the presence of mobile elements do not preclude the inclusion of an isolate in an analysis, but may be incorporated into the interpretation. 
-
-
-It should be noted that a set method will not always be appropriate, even within the same species, and the choice should be determined by the dataset and context of the data. Characteristics that should be noted are phylogenetic characterstics, the distribution of pairwise distances (homogeneity of the dataset) as well as the year of sampling (where this information is not provided the prefix of the MDU ID may be a useful indicator). 
+Other considerations that may impact an analysis include poor or outlying assemblies that can indicate that an isolate is not be suitable for analysis. In addition, the percentage of the genome which aligned to the reference (low percentage alignment would indicate that the reference could be reconsidered), distribution of the SNPs across the genome (a high concentration may indicate mobile elements). Observations that indicate poor assembly, alignment or the presence of mobile elements do not preclude the inclusion of an isolate in an analysis, but may be incorporated into the interpretation. 
 
 ## Choosing a method for determination of genomic relatedness
 
@@ -40,19 +34,3 @@ Determination of appropriate thresholds for clustering is species and dataset sp
 _heirBAPS_
 
 Single-linkage clustering treats all SNP distances as equal and does not incorporate the positional information of SNPs. For rapidly evolving species or datasets that are temporally restricted this positional information may not be relevant. However, for some datasets this sort of resolution will be important to interpret genomic relatedness. heirBAPS is an algorithm which assigns sequences to groups based on allele frequency. Sequences are partitioned based allele frequency, and these partitions further clustered again based on allele frequencies. This process can be repeated until the desired level of resolution is reached.
-
-_Bootstrap support_
-
-In some instances, the above algorithms may not be necessary or suitable, such as in instances where there is a clear clade of interest that is quite distinct from the rest of the phylogeny. In these instances an alternative approach, which may in fact be applied to many settings, is to identify clades of interest in a maximum-liklihood phylogeny based on high bootstrap support and perform clustering only on the isolates in those clades of interest. This approach has the advantage of being computationally less intensive and providing good resolution specific to isolates of interest.
-
-
-## Recommended methods for common species
-
-These methods are recommended for species for which interpretation of genomic relatedness is common at MDU. However these methods are not directly transferable to all cases, if there is a valid reason for implementing an alternative method or threshold this should be discussed with a senior Bioinformatician. Furthermore, 
-
-Species      | Recommended method | Alternative method |
--------------|--------------------|--------------------|
-*S. enterica* | Single-linkage clustering of pairwise distances (thresholds 5,10,20) | NA |
-*L. monocytogenes* | Single-linkage clustering of pairwise distances (thresholds 5,10) | heirBAPS |
-*M. tuberculosis* | Single-linkage clustering of pairwise distances (thresholds 5,12) | NA |
-Carbapenamase producing enterobacteria (CPE) | Bootstrap support | NA | 
