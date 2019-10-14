@@ -1,5 +1,5 @@
 ## Purpose
-This repository contains all instructions for the implementation of Bohra, a genomic pipeline to perform alignments, snp-detection and generation of phylogenetic trees.
+This repository contains all instructions for the implementation of Bohra, a genomic pipeline to perform alignments, snp-detection and generation of maximum-liklihood phylogenetic trees.
 Interpretation and application of these results is detailed in the Interpretation section of this page.
 
 ## Input
