@@ -1,6 +1,11 @@
 Bohra can be run in two modes `run` for an initial analysis and `rerun` for a re-analysis. A `.html` report is generated allowing for the visualisation of tree and examination of the dataset to provide insights that may be useful in interpretation of the results.
 
+
 ### Set up
+
+![](https://bioinformatics.mdu.unimelb.edu.au/~khhor/images/bohrawiki.png)
+*Figure 1 - Setting up A bohra run for interpretation of genomic relatedness*
+
 
 **Isolate selection**
 
