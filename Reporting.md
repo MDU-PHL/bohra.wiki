@@ -2,9 +2,7 @@ All data analysed for the purpose of interpretation of genomic relatedness will 
 
 Report the degree of genomic relationships for the isolates of interest to the requestor or epidemiologist. These may be supplied in tabular form (Table 1) and/or visualised by annotation of the phylogenetic tree with cluster membership (Figure 1)
 
-![](https://bioinformatics.mdu.unimelb.edu.au/~khhor/images/example_tree_deidentified.png)
-*Figure 1: Example phylogentic tree annotated with cluster membership*
-
+_Table 1 - Example of tabular representation of cluster membership_
 ID|CLuster ID|
 --|----------|
 sample_94||
@@ -26,3 +24,7 @@ sample_39|7|
 sample_61||
 sample_99|7|
 sample_30||
+
+![](https://bioinformatics.mdu.unimelb.edu.au/~khhor/images/example_tree_deidentified.png)
+*Figure 1: Example phylogentic tree annotated with cluster membership*
+
