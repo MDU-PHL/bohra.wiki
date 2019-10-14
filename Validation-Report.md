@@ -1,5 +1,7 @@
 ## Initial validation
 
+Validation of MMS147 is detailed in V0154 Validation of SNP detection and interpretation of genomic relatedness (Bohra)
+
 ### hqSNP detection and genomic relatedness
 
 Coverage | Accuracy (%)	| Sensitivity (%) | Specificity (%) | Positive predictive value (%) | Negative predictive value (%) | Reproducibility | MU | PASS/FAIL |
