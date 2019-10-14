@@ -1,6 +1,14 @@
 ## Introduction
 Determination and interpretation of genomic relatedness aims to find groups within a dataset and calculate the relative distances between individual isolates within those smaller groups. It can be performed using many methods, including but not limited to single-linkage analysis of pairwise SNP distances and application of SNP thresholds, as well as algorithms such as heirBAPS.  
 
+## Interpreting the degree of genomic-relatedness
+
+_Acceptance/Rejection_
+
+Only data that has passed MMS103 (Whole Genome Sequencing) is to be used in this test. As such all data will have met the LOD for hqSNP detection laid out in V0154 (>= 30X coverage). For this reason there are no circumstances under which this test should be rejected.
+
+_Interpretation_
+
 The interpretation of genomic relatedness is an iterative process, the requestor or epidemiologist of record is a vital participant in the interpretation. Results must be discussed with the requestor or epidemiologist until they are satisfied with the level of resolution the analysis has provided.
 
 If the analysis is part of an ongoing job request, for example surveillance or MJOI with an accepted interpretive method, this method should be continued. However, if the analysis is a new analysis, a best-practice approach should be chosen from the literature. This is an approach that is widely used by public health laboratories and is relevant to the species or species sub-type and the specific use case, with peer reviewed publications. If there is none available, then single-linkage clustering with SNP distance thresholds should be applied and resolution of dataset assessed and data presented to the requestor or epidemiologist of record. This process is detailed below in the decision tree represented in Figure 1.
@@ -37,17 +45,6 @@ _Bootstrap support_
 
 In some instances, the above algorithms may not be necessary or suitable, such as in instances where there is a clear clade of interest that is quite distinct from the rest of the phylogeny. In these instances an alternative approach, which may in fact be applied to many settings, is to identify clades of interest in a maximum-liklihood phylogeny based on high bootstrap support and perform clustering only on the isolates in those clades of interest. This approach has the advantage of being computationally less intensive and providing good resolution specific to isolates of interest.
 
-## Interpreting the degree of genomic-relatedness
-
-_Acceptance/Rejection_
-
-Only data that has passed MMS103 (Whole Genome Sequencing) is to be used in this test. As such all data will have met the LOD for hqSNP detection laid out in V0154 (>= 30X coverage). For this reason there are no circumstances under which this test should be rejected.
-
-_Interpretation_
-
-Interpreting the degree of genomic relatedness will be dependent upon the species involved, the specific question that is being addressed (outbreak investigations, surveillance etc) and also the method that is employed. Outbreak investigations will generally be interpreted in relation to an index or set of query isolate(s). Surveillance investigations should be interpreted in relation to any isolate for which a relationship has been identified, possibly within a given timeframe. The timeframe will likely be specified by the requesting organisation on the basis of disease characteristics such as incubation time, duration of illness and mode of transmission. 
-
-Relationships should be reported as degrees of relatedness, such as 'possibly', 'highly' or 'unlikely' with the method and criteria used to establish these degrees reported. 
 
 ## Recommended methods for common species
 
