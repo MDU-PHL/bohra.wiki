@@ -3,7 +3,7 @@ Determination and interpretation of genomic relatedness aims to find groups with
 
 If the analysis is part of an ongoing job request ie surveillance or MJOI the method used in prior analysis should be continued. However, if the analysis is a new analysis, a best-practice approach should be chosen from the literature. This is an approach that is widely used by public health laboratories and is relevant to the species or species sub-type and the specific use case, with peer reviewed publications. If there is none available, then single-linkage clustering with SNP distance thresholds should be applied and resolution of dataset assessed and data presented to the requestor or epidemiologist of record. This process is detailed below in the decision tree represented in Figure 1.
 
-![decision_tree_for_interpretaion](https://bioinformatics.mdu.unimelb.edu.au/~khhor/MDU/images/cluster_interpretation.png)
+![](https://bioinformatics.mdu.unimelb.edu.au/~khhor/MDU/images/cluster_interpretation.png)
 *Figure 1 Decision tree for process of interpretation of genomic relatedness*
 The choice of method used to determine genomic relatedness should be dependent upon the species involved, the context of the analysis and may involve incorporation of additional information and domain knowledge.
 
