@@ -1,5 +1,5 @@
 ## Introduction
-Determination and interpretation of genomic relatedness aims to find groups within a dataset and calculate the relative distances between individual isolates within those smaller groups. It can be performed using many methods, including but not limited to single-linkage analysis of pairwise SNP distances and application of SNP thresholds, as well as algorithms such as heirBAPS.  
+Determination and interpretation of genomic relatedness aims to find groups within a dataset and calculate the relative distances between individual isolates within those smaller groups. It can be performed using many methods, including but not limited to single-linkage analysis of pairwise SNP distances and application of SNP thresholds, as well as algorithms such as heirBAPS. 
 
 ## Interpreting the degree of genomic-relatedness
 
