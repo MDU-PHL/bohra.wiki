@@ -3,6 +3,7 @@ All data analysed for the purpose of interpretation of genomic relatedness will 
 Report the degree of genomic relationships for the isolates of interest to the requestor or epidemiologist. These may be supplied in tabular form (Table 1) and/or visualised by annotation of the phylogenetic tree with cluster membership (Figure 1)
 
 _Table 1 - Example of tabular representation of cluster membership_
+
 ID|CLuster ID|
 --|----------|
 sample_94||
