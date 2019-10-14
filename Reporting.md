@@ -2,4 +2,5 @@ All data analysed for the purpose of interpretation of genomic relatedness will 
 
 Report the degree of genomic relationships for the isolates of interest to the requestor or epidemiologist. These may be supplied in tabular form (Table 1) and/or visualised by annotation of the phylogenetic tree with cluster membership (Figure 1)
 
-example_tree_deidentified.pdf
+![](https://bioinformatics.mdu.unimelb.edu.au/~khhor/images/example_tree_deidentified.pdf)
+*Figure 1: Decision tree for process of interpretation of genomic relatedness*
