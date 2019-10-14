@@ -29,5 +29,5 @@ Outbreak 5 (S. enterica ser Barielly) | 100.0 | 100.0 | PASS
 Outbreak 6 (S. aureus) | 100.0 | 100.0 | PASS
 Outbreak 7 (S. enterica ser Infantis) | 98.0 | 100.0 | PASS
 Outbreak 8 (S. enterica ser Enteriditis) | 100.0 | 100.0 | PASS
-Outbreak 9 (S. enterica ser Typhimurium) | 88.9 | 100.0 | FAIL
+Outbreak 9 (S. enterica ser Typhimurium) | 100.0 | 100.0 | PAS
 
