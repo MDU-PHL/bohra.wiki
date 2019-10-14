@@ -1,4 +1,5 @@
 All data analysed for the purpose of interpretation of genomic relatedness will have passed MMS103 and therefore meet the LOD for inclusion into a dataset. Furthermore, detailed examination of the dataset and appropriate choice of references mean that there are no circumstances under which the test should be rejected.
 
-Relationships will be reported as degrees of relatedeness, such as possibly, highly or unlikely on the approved MDU Phylogentic Report template.
+Report the degree of genomic relationships for the isolates of interest to the requestor or epidemiologist. These may be supplied in tabular form (Table 1) and/or visualised by annotation of the phylogenetic tree with cluster membership (Figure 1)
 
+example_tree_deidentified.pdf
