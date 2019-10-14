@@ -5,7 +5,7 @@ Report the degree of genomic relationships for the isolates of interest to the r
 _Table 1 - Example of tabular representation of cluster membership_
 
 
-ID|CLuster ID|
+ID|Cluster ID|
 --|----------|
 sample_94||
 sample_29|2|
