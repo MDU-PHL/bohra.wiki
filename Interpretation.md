@@ -1,12 +1,14 @@
 ## Introduction
 Determination and interpretation of genomic relatedness aims to find groups within a dataset and calculate the relative distances between individual isolates within those smaller groups. It can be performed using many methods, including but not limited to single-linkage analysis of pairwise SNP distances and application of SNP thresholds, as well as algorithms such as heirBAPS.  
 
+The interpretation of genomic relatedness is an iterative process, the requestor or epidemiologist of record is a vital participant in the interpretation. Results must be discussed with the requestor or epidemiologist until they are satisfied with the level of resolution the analysis has provided.
+
 If the analysis is part of an ongoing job request, for example surveillance or MJOI with an accepted interpretive method, this method should be continued. However, if the analysis is a new analysis, a best-practice approach should be chosen from the literature. This is an approach that is widely used by public health laboratories and is relevant to the species or species sub-type and the specific use case, with peer reviewed publications. If there is none available, then single-linkage clustering with SNP distance thresholds should be applied and resolution of dataset assessed and data presented to the requestor or epidemiologist of record. This process is detailed below in the decision tree represented in Figure 1.
 
 ![](https://bioinformatics.mdu.unimelb.edu.au/~khhor/images/cluster_interpretation.png)
 *Figure 1: Decision tree for process of interpretation of genomic relatedness*
 
-The choice of method used to determine genomic relatedness should be dependent upon the species involved, the context of the analysis and may involve incorporation of additional information and domain knowledge.
+
 
 
 ## Examination of the dataset
