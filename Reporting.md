@@ -4,3 +4,25 @@ Report the degree of genomic relationships for the isolates of interest to the r
 
 ![](https://bioinformatics.mdu.unimelb.edu.au/~khhor/images/example_tree_deidentified.png)
 *Figure 1: Example phylogentic tree annotated with cluster membership*
+
+ID|CLuster ID|
+--|----------|
+sample_94||
+sample_29|2|
+sample_23|2|
+sample_32|2|
+sample_48|2|
+sample_28||
+sample_13|2|
+sample_65|2|
+sample_35|2|
+sample_78||
+sample_88|2|
+sample_80||
+sample_8|6|
+sample_20|6|
+sample_86|6|
+sample_39|7|
+sample_61||
+sample_99|7|
+sample_30||
