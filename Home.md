@@ -1,3 +1,1 @@
-## Welcome to the bohra wiki!
-
-Thank you for checking out our bohra wiki!! Here you will find information on installation, running and example outputs. If you have any questions please feel free to contact us via the issues tab!! 
+Thanks for checking out the bohra wiki! Here you will find information regarding installation options, pipeline options, setting up a run and see some sample reports.
