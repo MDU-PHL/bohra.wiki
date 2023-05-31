@@ -45,5 +45,5 @@ bohra run -p assemble -i isolates.tab -c contigs.tab (optional)
 This will generate read assessment, kmer ID, assemblies and assembly assessment, as well as annotation files.
 
 ## AMR and typing
-`bohra` comes with `abritAMR` and also a selection of _in silico_ typing tools including 
+`bohra` comes with `abritAMR` and also a selection of _in silico_ typing tools, described here 
 
