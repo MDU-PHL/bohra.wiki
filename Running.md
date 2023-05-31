@@ -35,3 +35,15 @@ bohra run -i isolates.tab -p snps -r <path_to_reference> -m mask.bed (optional)
 ```
 This will generate all the same files as the SNPs pipeline but also a phyologenetic tree.
 
+## Assemble
+This pipeline is particularly useful if you just want to assemble and annotate the genomes and do not require any variant or phylogenetic analysis. You can also provide existing assemblies that you just want to annotate. Be aware though that if not all assemblies are present you may end up with a mixture of assemblies - generated with different versions of tools or even tools. So please take care.
+
+The paths to contigs should be provided in a tab-delimited file with the first column the sample ID (needs to be the same as what is in the isolates.tab) and the second the path to where contigs can be found.
+```
+bohra run -p assemble -i isolates.tab -c contigs.tab (optional)
+```
+This will generate read assessment, kmer ID, assemblies and assembly assessment, as well as annotation files.
+
+## AMR and typing
+`bohra` comes with `abritAMR` and also a selection of _in silico_ typing tools including 
+
