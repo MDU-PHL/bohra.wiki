@@ -12,3 +12,8 @@ conda activate bohra
 bohra init
 ```
 This will create environments for all of the dependencies and also download [`babykraken`](https://github.com/MDU-PHL/babykraken) if you do not already have a kraken2 default database set up.
+4. Test your installation
+```
+bohra test
+```
+This will download and test a small dataset of _L. monocytogenes_ reads and a reference genome for testing.
