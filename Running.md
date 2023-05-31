@@ -51,6 +51,18 @@ bohra run -p amr_typing -i isolates.tab -c contigs.tab (optional) --abritamr_arg
 ```
 This will output all the same results as the assemble pipeline, with resistome, virulome, mlst and serotyping (where available).
 
+## Default
+The default pipeline is a good workhorse for general use. It will run the phylogeny and amr_typing pipelines, so ouptut snps, core genome alignments, phylogeny, assemble statistics, AMR, mlst and typers.
+```
+bohra run -p default -i isolates.tab -r <path_to_reference> -m mask.bed (optional)-c contigs.tab (optional) --abritamr_args <your_species> (optional - to turn on point mutations)
+```
+
+## Full (previously `pluspan`)
+This pipeline will run all the `bohra` modules (with the exception of the `preview` modules). It is essentially the default pipeline with the addition of the pangenome. This is provided as a separate pipeline because the pangenome can take some time to calculate, particularly on large datasets and may not always be needed. If there is seen to be a need the pangenome may be moved out to its own standalone pipeline. Let us know if this is a useful feature for you!!
+```
+bohra run -p full -i isolates.tab -r <path_to_reference> -m mask.bed (optional)-c contigs.tab (optional) --abritamr_args <your_species> (optional - to turn on point mutations)
+```
+
 
 
 
