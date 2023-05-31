@@ -45,5 +45,12 @@ bohra run -p assemble -i isolates.tab -c contigs.tab (optional)
 This will generate read assessment, kmer ID, assemblies and assembly assessment, as well as annotation files.
 
 ## AMR and typing
-`bohra` comes with `abritAMR` and also a selection of _in silico_ typing tools, described here 
+`bohra` comes with `mlst`,  [`abritAMR`](https://github.com/MDU-PHL/abritmar) and also a selection of _in silico_ typing tools, described [here](https://github.com/MDU-PHL/bohra/wiki/Typers). The typer used is determined by the kmer ID and so will only run if you have an appropriately formatted kraken database. By default, only AMR genes will be reported, however if you are interested in point mutations as well, you can use the `--abritamr_args` flag to provide the species or genus for which point mutations are to be idenftified. These are supplied from the AMRfinder plus database.
+```
+bohra run -p amr_typing -i isolates.tab -c contigs.tab (optional) --abritamr_args <your_species> (optional - to turn on point mutations)
+```
+This will output all the same results as the assemble pipeline, with resistome, virulome, mlst and serotyping (where available).
+
+
+
 
