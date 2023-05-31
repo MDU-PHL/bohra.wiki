@@ -52,6 +52,9 @@ conda create -n bohra-spades spades=<Your_favorite_version>
 ```
 bohra init
 ```
-This will NOT override your existing `bohra-spades` environment. 
+This will NOT override your new `bohra-spades` environment, it will check that it is present and then move on. 
+
+If there are particular versions of any of the tools `bohra` uses that you would like to update you can follow this same pattern. However, be aware that there may be unexpected errors or results, particularly if older versions are used. You can also reach out and request a particular tool or version be included.
+
 
 
