@@ -6,3 +6,9 @@ Bohra is a complex workflow with many dependencies, not all of which play well t
 ```
 conda create -n bohra bohra
 ```
+3. Install all the `bohra` dependencies. 
+```
+conda activate bohra
+bohra init
+```
+This will create environments for all of the dependencies and also download `babykraken` if you do not already have a kraken2 default database set up.
