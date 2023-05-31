@@ -8,6 +8,8 @@ Bohra was inspired by Nullarbor (https://github.com/tseemann/nullarbor) to be us
 # The pipeline
 Overall the bohra workflow has 7 modules
 
+![](https://github.com/MDU-PHL/bohra/blob/161710fc3d5b0c750b4b60cfb6c7f5449a15ee31/workflow.png)
+
 
 ## Preview
 
