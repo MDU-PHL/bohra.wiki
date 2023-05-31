@@ -5,5 +5,10 @@ Bohra is microbial genomics pipeline, designed predominantly for use in public h
 
 Bohra was inspired by Nullarbor (https://github.com/tseemann/nullarbor) to be used in public health microbiology labs for analysis of short reads from microbiological samples. The workflow itself is written in [Nextflow](https://www.nextflow.io) with a 'runner' tool for setup, written in python.
 
-# The pipelines
+# The pipeline
+Overall the bohra workflow has 7 modules
+
+
 ## Preview
+
+
