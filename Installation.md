@@ -42,4 +42,16 @@ For those who like a challenge, you can also generate your own conda environment
 * quicktree
 * newick_utils    
 
+# A note on assemblers
+`bohra` comes standard with [`shovill`](https://github.com/tseemann/shovill) as its default assembler (with spades version >= 3.15). In our experience this is a top all round performer for the majority of pathogens that are observed in our public health laboratory. However, if you would like to use spades or skesa, you are ofcourse free to. The standard `bohra` installation described above, also has spades version 3.13 and skesa version 2.4 as standard. It is possible to provide `spades` with additional options (for example `--cov-cutoff auto`). In addition, for the brave amongst you - you can always use a custom version of spades (or skesa). 
+1. Setup a bespoke spades environment with the version of your choice
+```
+conda create -n bohra-spades spades=<Your_favorite_version>
+```
+2. The setup the rest of the `bohra` dependencies
+```
+bohra init
+```
+This will NOT override your existing `bohra-spades` environment. 
+
 
