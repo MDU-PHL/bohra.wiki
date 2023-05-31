@@ -49,8 +49,9 @@ For those who like a challenge, you can also generate your own conda environment
 ```
 conda create -n bohra-spades spades=<Your_favorite_version>
 ```
-2. The setup the rest of the `bohra` dependencies
+2. Then setup the rest of the `bohra` dependencies
 ```
+conda activate bohra
 bohra init
 ```
 This will NOT override your new `bohra-spades` environment, it will check that it is present and then move on. 
