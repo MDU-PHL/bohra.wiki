@@ -5,7 +5,6 @@ Bohra is microbial genomics pipeline, designed predominantly for use in public h
 
 Bohra was inspired by Nullarbor (https://github.com/tseemann/nullarbor) to be used in public health microbiology labs for analysis of short reads from microbiological samples. The workflow itself is written in [Nextflow](https://www.nextflow.io) with a 'runner' tool for setup, written in python.
 
-# The pipeline
 Overall the bohra workflow has 7 modules.
 
 ![](https://github.com/MDU-PHL/bohra/blob/161710fc3d5b0c750b4b60cfb6c7f5449a15ee31/workflow.png)
@@ -19,6 +18,6 @@ Overall the bohra workflow has 7 modules.
 7. Panaroo - this module uses the gff files create in module 5 to calculate the pangenome of the dataset. This is only performed as part of the full pipeline.
 
 
-## Preview
+
 
 
