@@ -25,7 +25,7 @@ All results for each sequence are in a <sequence_id> folder in the directory you
 
 ## Overall dataset files
 
-All dataset level results are stored in a folder called `report`. This folder contains collated versions of all the summary files found in the sample directories, as well as the tree (if phylogeny was performed) and also the outputs of `panaroo` if the full pipeline was run. It also contains a `report.html` file, which is a standalone file that can be viewed in the browser and shared with collaborators or other stakeholders. A copy of one can be found [here](need to add a link).
+All dataset level results are stored in a folder called `report`. This folder contains collated versions of all the summary files found in the sample directories, as well as the tree (if phylogeny was performed) and also the outputs of `panaroo` if the full pipeline was run. It also contains a `report_<pipeline>.html` file, which is a standalone file that can be viewed in the browser and shared with collaborators or other stakeholders. A copy of one can be found [here](need to add a link). If you are going to rerun `bohra` continuously in a folder and want to keep a record of all the past `report` folders you can use the `--keep Y` flag, the report folder will be renamed and kept for archiving.
 
 
 
