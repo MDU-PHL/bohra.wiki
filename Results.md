@@ -26,5 +26,14 @@ All results for each sequence are in a <sequence_id> folder in the directory you
 ## Overall dataset files
 
 All dataset level results are stored in a folder called `report`. This folder contains collated versions of all the summary files found in the sample directories, as well as the tree (if phylogeny was performed) and also the outputs of `panaroo` if the full pipeline was run. It also contains a `report.html` file, which is a standalone file that can be viewed in the browser and shared with collaborators or other stakeholders. A copy of one can be found [here](need to add a link).
- 
+
+
+
+# The `work` folder. What is it?
+
+Nextflow is a workflow platform that allows you to run a pipeline - a series of processes or steps all tied together by their dependency on each other. For example - a tree can't be generated unless there is an multi-sequence alignment of some sort, which requires alignments and so on back to reads and a reference. The `bohra` pipelines are modular and can be run independently or as a whole. You can also run a pipeline, go away and check it add or remove sequences and then come back and re-run - and only the new sequences will be added - the whole thing will not be re-run on all of the samples that already have results. Or run a preview pipeline and then come back and run the full pipeline - the early steps will not be repeated. 
+This 'caching' of results is achieved by the `work` folder. When you run `bohra` a series of folders will be created in the location you run it, a whole lot of sample directories, a `report` directory and also a `work` directory. This `work` directory is where nextflow looks to find what has been performed already. It holds log files of each process that was run and also raw results. You can delete this folder if you want - there will be no explosions!! Your sample directories and report folders will all be fine. But if you want to rerun the same analysis for any reason - there will be no 'memory' of previous runs - so the whole pipeline will run again.
+
+
+
 
