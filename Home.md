@@ -17,7 +17,3 @@ Overall the bohra workflow has 7 modules.
 6. AMR and typing - this module uses assemblies to identify AMR determinants, MLST and also serotyping.
 7. Panaroo - this module uses the gff files create in module 5 to calculate the pangenome of the dataset. This is only performed as part of the full pipeline.
 
-
-
-
-
