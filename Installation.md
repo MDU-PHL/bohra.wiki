@@ -14,6 +14,14 @@ bohra init
 ```
 This will create environments for all of the dependencies and also download [`babykraken`](https://github.com/MDU-PHL/babykraken) if you do not already have a kraken2 default database set up.
 
+### Updating `conda`
+
+If you need to update your conda installation, you should run 
+```
+conda install -n base conda
+```
+This will install the latest version of conda.
+
 4. Test your installation
 ```
 bohra test
