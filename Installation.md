@@ -14,6 +14,12 @@ bohra init
 ```
 This will create environments for all of the dependencies and also download [`babykraken`](https://github.com/MDU-PHL/babykraken) if you do not already have a kraken2 default database set up.
 
+
+4. Test your installation
+```
+bohra test
+```
+
 ### Updating `conda`
 
 If you need to update your conda installation, you should run 
@@ -22,10 +28,6 @@ conda install -n base conda
 ```
 This will install the latest version of conda.
 
-4. Test your installation
-```
-bohra test
-```
 This will download and test a small dataset of _L. monocytogenes_ reads and a reference genome for testing.
 
 # Other options
