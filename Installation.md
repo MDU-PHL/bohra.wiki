@@ -1,5 +1,5 @@
 # Recommended
-Bohra is a complex workflow with many dependencies, not all of which play well together. Bohra is best installed with conda using the instructions below.
+Bohra is a complex workflow with many dependencies, not all of which play well together. Bohra is best installed with conda using the instructions below. The bohra workflow is best run with `conda >= 22.9` If you are running with a lower version it is STRONGLY recommended you update. If you choose not there maybe unexpected behaviour!!
 
 1. Make sure you have a current version of `miniconda` - Instructions for installation can be found [here](https://docs.conda.io/en/latest/miniconda.html)
 
