@@ -1,3 +1,4 @@
+
 # Choosing your pipeline
 `bohra` is made up of modules, these modules are grouped together into 7 possible pipelines. All pipelines require at least an input file with the sample ID and paths to read 1 and read2. If you have these files in a folder somewhere you can use 
 ```
